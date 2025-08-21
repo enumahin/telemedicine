@@ -3,7 +3,7 @@
 ## Description
 Telemedicine Data Objects
 
-This is a data package for the CDR project.
+This is a data package for the telemedicine project.
 
 ## Requirements
 
@@ -19,7 +19,7 @@ This is a data package for the CDR project.
 
 1. Run `mvn package`
 2. Include the generated jar file or the github link in your project
-3. Use the `com.alienworkspace.cdr.model` package
+3. Use the `com.alienworkspace.telemedicine.model` package
 
 ## License
 
